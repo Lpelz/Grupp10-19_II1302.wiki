@@ -1,6 +1,6 @@
 # Welcome to project group 10 wiki!
 
-- **Projektplanering** (projektfaser/iterationer, roller/ansvar/arbetsfördelning ..) (_Alexander Broms_), länk
+- **Projektplanering** (projektfaser/iterationer, roller/ansvar/arbetsfördelning ..) (_Alexander Broms_), [länk](https://gits-15.sys.kth.se/lpelz/Grupp10-19II1302/wiki/0-Projektplanering)
 - **Vision** (_Sam Florin_), [länk](https://gits-15.sys.kth.se/lpelz/Grupp10-19_II1302/wiki/1-Vision)
 - **Krav** (_Sam Florin_), [länk](https://gits-15.sys.kth.se/lpelz/Grupp10-19_II1302/wiki/2-Krav)
 - **Arkitektur** (_Love Britten Austin Pelz_), [länk](https://gits-15.sys.kth.se/lpelz/Grupp10-19_II1302/wiki/3-Arkitektur)
