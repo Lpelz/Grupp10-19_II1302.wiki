@@ -6,3 +6,5 @@
 - **Arkitektur** (_Love Britten Austin Pelz_), [länk](https://gits-15.sys.kth.se/lpelz/Grupp10-19_II1302/wiki/3-Arkitektur)
 - **Design-Utveckling-Implementation-Drift** (_Samtliga_), [länk](https://gits-15.sys.kth.se/lpelz/Grupp10-19_II1302/wiki/4-Design-och-utveckling)
 - **Test** (_Sam Florin_), länk
+
+**Slutrapport** [länk](https://gits-15.sys.kth.se/lpelz/Grupp10-19_II1302/wiki/1-Vision)
