@@ -7,4 +7,4 @@
 - **Design-Utveckling-Implementation-Drift** (_Samtliga_), [länk](https://gits-15.sys.kth.se/lpelz/Grupp10-19_II1302/wiki/4-Design-och-utveckling)
 - **Test** (_Sam Florin_), länk
 
-**Slutrapport** [länk](https://gits-15.sys.kth.se/lpelz/Grupp10-19_II1302/wiki/1-Vision)
+**Slutrapport** [länk](https://drive.google.com/open?id=1ELvp-Z4hh6dSdm-7KqqICTcXgYPlCXELZW6jZrEQxSw)
